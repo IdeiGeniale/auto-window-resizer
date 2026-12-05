@@ -1,8 +1,6 @@
 # auto-window-resizer
 A simple Linux shell script that automatically resizes windows for you!
 
----
-
 ## How to use
 1. Download the "window-resizer.sh" file from this repo!
 2. Open the file in a standard text editor
